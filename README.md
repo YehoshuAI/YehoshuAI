@@ -26,7 +26,7 @@ Our work explores software engineering, developer tools, automation, static anal
 
 ## Featured project
 
-**DotNet Bundle Studio** — a desktop toolkit for exploring, editing, and rebuilding .NET bundles.
+**[DotNet Bundle Studio](https://github.com/YehoshuAI/DotNetBundleStudio)** — a desktop toolkit for exploring, editing, and rebuilding .NET bundles.
 
 ---
 
