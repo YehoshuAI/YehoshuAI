@@ -1,16 +1,37 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**YehoshuAI/YehoshuAI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="assets/guardian.jpg" alt="The YehoshuAI Guardian" width="760" />
 
-Here are some ideas to get you started:
+# YehoshuAI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Beyond the ordinary.**
+
+*Independent software development & digital innovation.*
+
+</div>
+
+---
+
+## About
+
+YehoshuAI is an independent software development identity built around a simple idea: powerful software should be intuitive, reliable, and uncompromising in its design.
+
+Our work explores software engineering, developer tools, automation, static analysis, and creative technology. We are not defined by a single programming language, platform, or framework.
+
+## What drives us
+
+- **Precision** — thoughtful engineering, reliability, and attention to detail.
+- **Curiosity** — exploring how software works and discovering new possibilities.
+- **Identity** — creating experiences with a distinctive personality.
+
+## Featured project
+
+**DotNet Bundle Studio** — a desktop toolkit for exploring, editing, and rebuilding .NET bundles.
+
+---
+
+<div align="center">
+
+**Created by YehoshuAI**
+
+</div>
